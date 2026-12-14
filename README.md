@@ -54,6 +54,8 @@ Em [`doc/modelos/`](doc/modelos) ficam os modelos que todo projeto usa: [escopo 
 
 ## Como começar
 
+Máquina nova? Configure antes o [ambiente de desenvolvimento](doc/ambiente-de-desenvolvimento.md) (WSL 2, Docker, terminal e VS Code).
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate          # no Linux ou macOS: source .venv/bin/activate
