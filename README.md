@@ -27,6 +27,7 @@ nome-do-projeto/
 │   └── processed/       # dados gerados pelo projeto
 ├── notebooks/           # exploração em Jupyter
 ├── doc/                 # documentação e insumos para os agentes e skills
+│   └── modelos/         # escopo de engenharia, especificação de painel, indicadores, requisitos, rastreabilidade, card e produto de dados
 ├── .claude/
 │   ├── agents/          # subagentes do projeto
 │   └── skills/          # skills que os agentes usam
@@ -46,6 +47,10 @@ A estrutura acima é a base. Cada tipo de projeto remove o que não usa e acresc
 | Pipeline de dados | Acrescente `infra/` (Terraform) e `dags/` (Airflow) | [pipelines-serverless-aws](https://github.com/TASIO852/pipelines-serverless-aws) |
 | API ou app | `src/<módulo>/` por responsabilidade e `pytest.ini` | [python-backend-lab](https://github.com/TASIO852/python-backend-lab) |
 | Coleção de estudos | Uma subpasta por projeto, cada uma com o próprio README e `requirements.txt` | [web-scraping-lab](https://github.com/TASIO852/web-scraping-lab) |
+
+## Modelos de documentação
+
+Em [`doc/modelos/`](doc/modelos) ficam os modelos que todo projeto usa: [escopo de engenharia de dados](doc/modelos/escopo-engenharia-de-dados.md), [especificação de painel](doc/modelos/especificacao-de-painel.md), [mapeamento de indicadores](doc/modelos/mapeamento-de-indicadores.md), [levantamento de requisitos](doc/modelos/levantamento-de-requisitos.md), [matriz de rastreabilidade](doc/modelos/matriz-de-rastreabilidade.md), [card de tarefa](doc/modelos/card-de-tarefa.md) e [documentação de produto de dados](doc/modelos/documentacao-produto-de-dados.md).
 
 ## Como começar
 
